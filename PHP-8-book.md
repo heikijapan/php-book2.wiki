@@ -1,0 +1,1 @@
+“I love coding. But coding isn't the thing I moved to Okinawa to do.”
