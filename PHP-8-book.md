@@ -38,4 +38,17 @@ echo $i;
 ?>
 ```
 
+FOR loop can also be used like this:
+```php
+// this will give <ul> with odd numbers, all even numbers will be skipped because using continue.
+<ul>
+<?php for ($i = 1; $i <= 10; $i++): ?>
+    <?php if($i % 2 == 0) continue; ?>
+<li><?= $i ?></li>
+
+<?php endfor; ?>
+</ul>
+```
+
+
 
