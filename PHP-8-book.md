@@ -18,7 +18,7 @@ These help control code execution flow: **BREAK**, **CONTINUE**, , **RETURN**, *
 
 There are three types of LOOPS in PHP: FOR, FOREACH and WHILE loop.
 
-### FOREACH loop
+### FOREACH
 
 Is the most commonly used loop and it is used heavily when working with ARRAYS and data structures.
 
@@ -28,7 +28,7 @@ echo $name;
 ?>
 ```
 
-### FOR loop
+### FOR
 
 Use this type of loop when you know beforehand how many times the loop should run.
 
