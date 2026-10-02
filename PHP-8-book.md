@@ -50,5 +50,20 @@ FOR loop can also be used like this:
 </ul>
 ```
 
+### WHILE
+This is also a SUPER cool loop and is very often used when getting data from a database. This is also useful when reading files from a dir.
+
+It is different from FOR and FOREACH loop cos it will be running all the time WHILE certain condition is TRUE.
+
+```php
+<?php
+$images_dir = __DIR__ . '/images';
+$images_dir_handle = opendir($images_dir);
+
+while (($my_image = readdir($images_dir_handle)) !== FALSE) {
+echo $my_image;
+}
+?>
+```
 
 
