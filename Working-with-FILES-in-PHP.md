@@ -6,6 +6,10 @@ These are some useful functions to work with files:
 
 - it is usually used with `$handle` variable which is the OPEN STREAM that this function creates, like this `$handle = opendir(__DIR__ . '/images');`
 
-## `closedir` - this is an opposite to `opendir()` function which closes FILE STREAM. It should be used with `opendir()` function.
+## `closedir`
 
-## `readdir()` - this is a very helpful function which reads files inside a DIR one by one and **remembers** the last file it went through. Usually used together with `WHILE` loop.
+- this is an opposite to `opendir()` function which closes FILE STREAM. It should be used with `opendir()` function.
+
+## `readdir()`
+
+- this is a very helpful function which reads files inside a DIR one by one and **remembers** the last file it went through. Usually used together with `WHILE` loop.
