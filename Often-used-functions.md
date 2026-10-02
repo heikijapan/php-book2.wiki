@@ -1,7 +1,7 @@
 
 ## URL related
 
-** `rawurlencode();`
+**`rawurlencode();`**
 
 - Use it when manually building URL using $variables. It encodes special characters like spaces etc into safe url `/profile/Heiki%20%26%20Jane`.
 
