@@ -36,10 +36,8 @@ array(4) {
   ["filename"]=>
   string(14) "my_lovely_file"
 }
-/* It can also extract only info needed eg filename or extension. For that PATHINFO_EXTENSION constants are used.
-
-BUT it does not care if that extension really exists or not, it will just take the last thing which is separated by '.' dot and that's it.
-*/
+// It can also extract only info needed eg filename or extension. For that PATHINFO_EXTENSION constants are used.
+// BUT it does not care if that extension really exists or not, it will just take the last thing which is separated by '.' dot and that's it.
 
 echo pathinfo('my_lovely_file.pdf', PATHINFO_EXTENSION); // output will be 'pdf'.
 
