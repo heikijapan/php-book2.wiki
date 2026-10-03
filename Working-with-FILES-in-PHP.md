@@ -40,6 +40,7 @@ array(4) {
 // BUT it does not care if that extension really exists or not, it will just take the last thing which is separated by '.' dot and that's it.
 
 echo pathinfo('my_lovely_file.pdf', PATHINFO_EXTENSION); // output will be 'pdf'.
+```
 
 ## `filesize()`
 
