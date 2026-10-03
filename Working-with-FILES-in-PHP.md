@@ -41,6 +41,36 @@ array(4) {
 
 echo pathinfo('my_lovely_file.pdf', PATHINFO_EXTENSION); // output will be 'pdf'.
 
+## `filesize()`
+
+- gives file size in bytes and if you want to make it to KB then `filesize($my_file) / 1024` and when MB needed then `filesize($my_file) / 1024 / 1024`
+
+## `is_dir()`
+
+- checks if the directory exists
+
+## `is_file()`
+
+- this function is much more precise than `is_dir` because it checks both is bath and the file exist and if bath does not exist then it already fails (false).
+
+## `is_readable()`
+
+- checks permissions if PHP can read the file
+
+## `is_writable()`
+
+- can PHP write on this file or not? it checks permissions.
+
+## `file_exists()`
+
+- it checks if a path on filesystem exists
+- path can point to a file or folder (dir)
+- it does not tell if it is a dir or a file
+- if expecting a file then `is_file()` and if expecting a dir then `is_dir` should be used
+
+- this checks if a folder or file exists, but it does not check if it is a true file because filesystems can also have just links and shortcuts as well. Therefore more specific functions like `is_file` and `is_dir` should be used.
+
+
 
 
 
