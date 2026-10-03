@@ -1,9 +1,7 @@
 - The more you learn and master arrays the better and dynamic your apps will be.
 - Arrays are very good for data analyses as well.
 
-## Useful and often used array functions
-
-### `array_values`
+## `array_values`
 
 This generates new array from array that has some unset values.
 
