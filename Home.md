@@ -1,1 +1,19 @@
 Welcome to the php-book2 wiki!
+
+## MILESTONE 1:
+
+Your priority should be getting comfortable with things like functions, arrays, strings, forms, files, sessions, OOP basics, PDO/MySQL, error handling, classes, namespaces, Composer, and building complete small apps. Once normal PHP starts feeling natural, internals will make much more sense.
+
+A good trigger point for starting PHP internals seriously would be when you can build a small app without constantly asking, “what function do I need here?” You don’t need to be advanced, but you should be comfortable reading ordinary PHP code.
+
+## Stack
+1. PHP 8.2+
+1. JavaScript (focus: visualization, data structures, UI)
+1. Laravel
+1. C (focus: data structures, PHP internals)
+1. MySQL
+1. Docker
+1. Chart.js
+1. Linux (ubuntu)
+1. CSS & Tailwind (visualization & layouts)
+1. 
