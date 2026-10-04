@@ -13,6 +13,7 @@ A good trigger point for starting PHP internals seriously would be when you can 
 1. Laravel
 1. C (focus: data structures, PHP internals)
 1. MySQL
+1. Bash 
 1. Docker
 1. Chart.js
 1. Linux (ubuntu)
