@@ -1,3 +1,5 @@
+>> KEYWORDS: data modeling, data structures and algorithms, 
+
 So your first analytics stack could simply be:
 
 MySQL
@@ -12,7 +14,8 @@ Chart.js
 
 ## Main DOMAIN of interest:
 
-Human Anatomy, Biomechanics and Exercise selection
+- Human Anatomy, Biomechanics and Exercise selection
+- I want to know which muscles are engaged when performing movements (I test all exercises and learn which muscles get involved)
 
 ## SUPPORTING CORE SOFTWARE stack:
 
