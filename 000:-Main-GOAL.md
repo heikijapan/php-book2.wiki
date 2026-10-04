@@ -1,4 +1,8 @@
->> KEYWORDS: data modeling, data structures and algorithms, 
+> KEYWORDS: data modeling, data structures and algorithms, 
+
+## Projects to work on
+
+- One project I would seriously recommend you eventually build is an Exercise Atlas.
 
 So your first analytics stack could simply be:
 
