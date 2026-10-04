@@ -18,4 +18,26 @@ A good trigger point for starting PHP internals seriously would be when you can 
 1. Chart.js
 1. Linux (ubuntu)
 1. CSS & Tailwind (visualization & layouts)
-1. 
+
+## Bash
+cd
+ls
+pwd
+mkdir
+rm
+cp
+mv
+cat
+less
+grep
+find
+chmod
+chown
+ps
+kill
+systemctl
+ssh
+curl
+pipes |
+redirection > >>
+environment variables
