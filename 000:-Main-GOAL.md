@@ -1,4 +1,5 @@
 So your first analytics stack could simply be:
+
 MySQL
 ↓
 PHP
@@ -9,27 +10,18 @@ JavaScript (interactive visualization)
 ↓
 Chart.js
 
-YOUR DOMAIN
-────────────
-Anatomy
-Biomechanics
-Exercise selection
+## Main DOMAIN of interest:
 
-YOUR SOFTWARE CORE
-──────────────────
-PHP
-MySQL
-JavaScript
+Human Anatomy, Biomechanics and Exercise selection
 
-YOUR VISUALIZATION LAYER
-────────────────────────
-CSS
-Chart.js
-Three.js
+## SUPPORTING CORE SOFTWARE stack:
 
-YOUR SCIENTIFIC TOOLBOX — later
-────────────────────────────────
-Python
-NumPy
-pandas
-SciPy
+PHP, MySQL, JavaScript
+
+## VISUALIZATION LAYER:
+
+CSS, Chart.js, Three.js
+
+## SCIENTIFIC TOOLBOX — later
+
+Python, NumPy, pandas, SciPy
