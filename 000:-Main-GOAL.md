@@ -4,6 +4,7 @@
 
 - One project I would seriously recommend you eventually build is an Exercise Atlas.
 - anatomy + exercise science + biomechanics + PHP + MySQL + data structures + visualization. That is much more distinctive than simply becoming another PHP developer.
+- So for you I'd set the threshold at approximately 100–150 serious hours of C, then begin the PHP Internals Book while continuing C alongside it. You absolutely don't need 500–1000 hours before touching php-src.
 
 So your first analytics stack could simply be:
 
