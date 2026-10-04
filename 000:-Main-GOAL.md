@@ -3,6 +3,7 @@
 ## Projects to work on
 
 - One project I would seriously recommend you eventually build is an Exercise Atlas.
+- anatomy + exercise science + biomechanics + PHP + MySQL + data structures + visualization. That is much more distinctive than simply becoming another PHP developer.
 
 So your first analytics stack could simply be:
 
