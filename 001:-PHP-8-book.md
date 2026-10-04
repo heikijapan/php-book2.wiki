@@ -7,3 +7,13 @@ I love PHP so so much that I decided write a book on PHP for learning purposes. 
 
 < GOALS >
 1. Try to use PHP, Bash and C in your daily life for AUTOMATIONS etc
+1. Become insanely good at CSS layout.
+1. 
+
+< SUGGESTIONS >
+- If I were designing your next few years, I'd make PHP your main language, MySQL your deep specialty, and learn enough C to eventually read MySQL/PHP internals.
+- You do not need to master C before starting, but PHP itself is primarily implemented in C, so eventually you need enough C to comfortably read things.
+
+< RESOURCES >
+- "PHP internals book! => https://www.phpinternalsbook.com/index.html
+- 
