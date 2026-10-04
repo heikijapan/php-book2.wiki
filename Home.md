@@ -8,7 +8,7 @@ A good trigger point for starting PHP internals seriously would be when you can 
 
 ## Stack
 1. PHP 8.2+
-1.1 Composer
+   1.1 Composer
 1. JavaScript (focus: visualization, data structures, UI)
 1. Laravel
 1. C (focus: data structures, PHP internals)
