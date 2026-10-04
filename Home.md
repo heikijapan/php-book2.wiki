@@ -16,7 +16,7 @@ A good trigger point for starting PHP internals seriously would be when you can 
 1. Bash 
 1. Docker
 1. Chart.js
-1. Tree.js
+1. Three.js
 1. Linux (ubuntu)
 1. CSS & Tailwind (visualization & layouts)
 
