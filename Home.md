@@ -50,3 +50,11 @@ for
 while
 variables
 functions
+
+├── Linux commands
+├── Git
+├── MySQL CLI
+├── PHP CLI
+├── Composer
+├── Nginx tools
+└── Docker
