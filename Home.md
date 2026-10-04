@@ -20,6 +20,8 @@ A good trigger point for starting PHP internals seriously would be when you can 
 1. CSS & Tailwind (visualization & layouts)
 
 ## Bash
+
+But you do not need to “master Bash” deeply at first. Learn the practical shell skills:
 cd
 ls
 pwd
@@ -41,3 +43,10 @@ curl
 pipes |
 redirection > >>
 environment variables
+
+Then basic Bash scripting:
+if
+for
+while
+variables
+functions
