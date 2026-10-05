@@ -10,6 +10,8 @@ A good trigger point for starting PHP internals seriously would be when you can 
 1. PHP 8.2+
     1. Composer
 1. JavaScript (focus: visualization, data structures, UI)
+    1. Basics of Statistics (what are different types of charts eg pie pr bar chart showing! U need to understand its axes very well)
+1. TypeScript 7+
 1. Laravel
 1. C (focus: data structures, PHP internals)
 1. MySQL
