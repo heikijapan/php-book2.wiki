@@ -12,13 +12,15 @@ A good trigger point for starting PHP internals seriously would be when you can 
 < 2027 >
 1. PHP 8.2+
     1. Composer
+1. MySQL (and database internals with C)
+1. CSS & Tailwind (visualization & layouts)
 1. C (focus: data structures, PHP internals)
 1. Laravel
-1. MySQL (and database internals with C)
 1. Bash 
 1. Docker
 1. Linux (ubuntu)
-1. CSS & Tailwind (visualization & layouts)
+1. NginX
+
 
 < 2028 >
 1. JavaScript (focus: visualization, data structures, UI)
