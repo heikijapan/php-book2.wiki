@@ -16,5 +16,6 @@ $stmt = $pdo->prepare("SELECT * FROM `notes` WHERE `id` < {$id}");
 ```
 
 - Of course this is not going to stop all SQL attacks, but it will limit it. But aside of DB connections TYPE CASTING will harden the system a lot.
+- `Never combine or insert` user input directly into SQL statements.
 
 PS! SQL injections are super big SECURITY ISSUE and therefore should be taken very seriously. `PDO` uses placeholders
