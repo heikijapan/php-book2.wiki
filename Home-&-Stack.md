@@ -20,6 +20,7 @@ A good trigger point for starting PHP internals seriously would be when you can 
 1. Docker
 1. Linux (ubuntu)
 1. NginX
+1. minimum of JavaScript to do basic thing
 
 
 < 2028 >
