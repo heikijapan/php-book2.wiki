@@ -13,7 +13,7 @@ $stmt->execute()
 } catch (PDOException $e) {
 
 // This logs errors into server log file, DIR can be found using phpinfo()
-// If you want to use your own log file, then use `log_errors();`
+// If you want to use your own log file, then use log_errors();
 error_log($e->getMessage());
 
 $msg = 'Something went wrong! Cannot connect to MySQL database`;
