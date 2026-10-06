@@ -1,0 +1,1 @@
+PDO is safe way to connect to MySQL databases using PHP.
