@@ -12,5 +12,10 @@
 - It builds part of URL after `?` from an array
 
 ```php
-// LISA SIIA oige code
+http_build_query(['page' => 10]);
+# This function uses an array to build correct url parameters
 ```
+
+- `min(1,10)` compare 1 and 10, then use smaller number which is 1 in this case.
+
+- `max(1,10)` compare 1 & 10, and take bigger, 10 in this case.
